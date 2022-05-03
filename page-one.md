@@ -1,7 +1,7 @@
 Welcome to the random wiki!
 
 Here's a line.
-Here's another line.
+<a id="someline"></a>Here's another line.
 
 ## Heading 2 stuff
 
